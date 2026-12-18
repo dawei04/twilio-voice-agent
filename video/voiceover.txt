@@ -1,0 +1,23 @@
+AI VOICEOVER SCRIPT — Maple Street Bistro demo video
+One numbered line = one TTS clip. Generate each line separately so timing
+can be nudged in the editor without re-recording. The entrant does not
+appear on camera or microphone; narration is AI-generated and captions
+are burned in. Do not add background music (copyright risk); silence or
+royalty-free room tone only.
+
+[01] Small restaurants miss bookings when staff can't reach the phone.
+[02] This is a voice AI hotline that takes reservations over a real phone line.
+[03] The same dialogue engine runs locally with no phone at all.
+[04] Watch it book a table in four turns, then hear the real call.
+[05] (real call audio — no voiceover) Scenario A from demo-transcript.md
+[06] When a slot is full, the agent offers alternatives instead of a dead end.
+[07] (real call audio — no voiceover) Scenario B, first three turns
+[08] Callers can change their mind mid-call, correct their name, or cancel at any point.
+[09] Zero-dependency Node. One state machine drives Twilio Conversation Relay in real time,
+[10] with a Gather fallback and a local simulator sharing the exact same logic.
+[11] Bookings land in the system instantly. Call the number on screen and try it. Thanks for watching.
+
+TTS settings: one consistent English voice, ~150 wpm, no dramatic pauses.
+Export WAV 48 kHz mono per line: vo-01.wav ... vo-11.wav (skip 05/07).
+If the recorded call differs from the script (date, code), re-caption
+that segment from the actual audio — captions must match what is heard.

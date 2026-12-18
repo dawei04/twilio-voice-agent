@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1280" height="720" fill="#fff7ed"/>
+  <text x="640" y="64" text-anchor="middle" font-size="36" font-weight="700" fill="#7c2d12">Maple Street Bistro — Voice Booking Hotline</text>
+  <text x="640" y="100" text-anchor="middle" font-size="20" fill="#9a3412">One dialogue state machine, three transports (zero-dependency Node.js)</text>
+
+  <g font-size="21" fill="#431407">
+    <rect x="60" y="180" width="300" height="110" rx="16" fill="#ffedd5" stroke="#fb923c" stroke-width="2"/>
+    <text x="210" y="222" text-anchor="middle" font-weight="700">Caller</text>
+    <text x="210" y="252" text-anchor="middle" font-size="18">dials the Twilio number</text>
+
+    <rect x="490" y="150" width="300" height="170" rx="16" fill="#ffffff" stroke="#fb923c" stroke-width="2"/>
+    <text x="640" y="192" text-anchor="middle" font-weight="700">Twilio Voice</text>
+    <text x="640" y="226" text-anchor="middle" font-size="18">Conversation Relay</text>
+    <text x="640" y="252" text-anchor="middle" font-size="18">speech-to-text + text-to-speech</text>
+    <text x="640" y="278" text-anchor="middle" font-size="18">interruptions, DTMF</text>
+    <text x="640" y="304" text-anchor="middle" font-size="16" fill="#9a3412">Gather = trial-account fallback</text>
+
+    <rect x="920" y="150" width="300" height="170" rx="16" fill="#ffffff" stroke="#fb923c" stroke-width="2"/>
+    <text x="1070" y="192" text-anchor="middle" font-weight="700">This service</text>
+    <text x="1070" y="226" text-anchor="middle" font-size="18">POST /voice (TwiML)</text>
+    <text x="1070" y="252" text-anchor="middle" font-size="18">WS /relay (JSON prompts)</text>
+    <text x="1070" y="278" text-anchor="middle" font-size="18">POST /simulate (local)</text>
+    <text x="1070" y="304" text-anchor="middle" font-size="16" fill="#9a3412">no dependencies, Node ≥ 18</text>
+
+    <rect x="490" y="420" width="300" height="140" rx="16" fill="#ffedd5" stroke="#fb923c" stroke-width="2"/>
+    <text x="640" y="462" text-anchor="middle" font-weight="700">Dialogue state machine</text>
+    <text x="640" y="494" text-anchor="middle" font-size="18">party → day/time → name</text>
+    <text x="640" y="520" text-anchor="middle" font-size="18">→ read-back confirm → code</text>
+    <text x="640" y="546" text-anchor="middle" font-size="16" fill="#9a3412">change / cancel / retry built in</text>
+
+    <rect x="920" y="420" width="300" height="140" rx="16" fill="#ffffff" stroke="#fb923c" stroke-width="2"/>
+    <text x="1070" y="462" text-anchor="middle" font-weight="700">Availability adapter</text>
+    <text x="1070" y="494" text-anchor="middle" font-size="18">SAMPLE slots in this build</text>
+    <text x="1070" y="520" text-anchor="middle" font-size="18">swap for a real booking</text>
+    <text x="1070" y="546" text-anchor="middle" font-size="18">system in production</text>
+  </g>
+
+  <g stroke="#ea580c" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M360 235 H482"/>
+    <path d="M790 235 H912"/>
+    <path d="M1000 320 V400 H800"/>
+    <path d="M790 490 H912"/>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0 0 L8 3 L0 6 Z" fill="#ea580c"/>
+    </marker>
+  </defs>
+  <text x="640" y="660" text-anchor="middle" font-size="18" fill="#9a3412">Availability uses clearly-labelled sample data. Conversation Relay handler verified locally; live Twilio test pending account upgrade.</text>
+</svg>
